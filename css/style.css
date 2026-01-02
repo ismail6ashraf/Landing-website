@@ -1,0 +1,251 @@
+html {
+    scroll-behavior: smooth;
+}
+.row {
+    margin-top: 50px;
+}
+
+body {
+    font-family: 'Cairo', sans-serif;
+}
+
+* {
+    padding: 0;
+    margin: 0;
+}
+
+#nav-bar {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.navbar {
+    background-image: linear-gradient(to right, #a517ba, #5f1782);
+    padding: 0 !important;
+}
+
+.navbar-brand img {
+    height: 30px;
+    padding-left: 20px;
+}
+
+.navbar-nav li {
+    padding: 0 15px;
+}
+
+.navbar-nav li a {
+    color: #fff !important;
+    font-weight: 500;
+    float: right;
+    text-align: left;
+}
+
+.fa-bars {
+    color: #fff;
+    font-size: 20px !important;
+}
+
+.navbar-toggler {
+    outline: none !important;
+}
+
+/* -----------------------------------banner Section------------------------------------------ */
+
+#banner {
+    background-image: linear-gradient(to right, #a517ba, #5f1782);
+    color: #fff;
+    padding-top: 5%;
+}
+
+.promo-title {
+    font-size: 40px;
+    font-weight: 500;
+    padding-top: 100px;
+}
+
+.banner img {
+    height: 20px;
+}
+
+.banner a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.banner .p {
+    color: #e0d6d6;
+    line-height: 1.8;
+}
+
+.bottom-img {
+    width: 100%;
+}
+
+
+/* ------------------------------------services Section-------------------------------------- */
+
+#services {
+    padding: 80px 0;
+}
+
+.seservices-img {
+    width: 100px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.services {
+    padding: 20px;
+}
+
+.services h3 {
+    font-family: cursives;
+}
+
+.services p {
+    line-height: 1.8;
+    color: #777;
+}
+
+.title {
+    position: relative;
+}
+
+.title::before {
+    content: "";
+    position: absolute;
+    top: 123%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 40%;
+    height: 5px;
+    background-color: #7b1798;
+}
+
+#services .btn {
+    box-shadow: none;
+    padding: 14px;
+    border-radius: 20px;
+    background-image: linear-gradient(to right, #a517ba, #5f1782);
+    border: none;
+}
+
+/* -------------------------about-us section--------------------- */
+#about {
+    background: #f8f9fa;
+    padding-bottom: 80px;
+    padding-top: 80px;
+}
+
+.row {
+    margin-top: 50px;
+}
+
+.title-us {
+    font-size: 40px;
+    margin-top: 50px;
+    font-weight: 600;
+}
+
+.about-us ul {
+    margin-left: 15px;
+}
+
+.about-us ul li {
+    line-height: 1.8;
+    color: #777;
+    margin: 0 12px;
+}
+
+/* ----------------------------testimonials  section----------------------------------- */
+#testimonials {
+    padding-top: 80px;
+    padding-bottom: 80px;
+}
+
+.testimonials {
+    border-left: 5px solid #7b1798;
+    margin-top: 50px;
+    margin-left: 50px;
+}
+
+.testimonials img {
+    border-radius: 50%;
+    height: 150px;
+    width: 150px;
+    margin: 0 40px;
+}
+
+.testimonials p {
+    margin-top: 20px;
+    margin-bottom: 20px;
+    margin-left: 60px;
+}
+
+/* ----------------------------------Social media section---------------------------------------------------- */
+#social-media {
+    background: #f8f9fa;
+    padding: 80px 0;
+}
+
+#social-media p {
+    font-size: 30px;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+.social-icons img {
+    width: 60px;
+    transition: 0.5s;
+}
+
+.social-icons a:hover img {
+    transform: translateY(-10px);
+}
+
+/* -------------------------------------footer section----------------------------------------------------------------- */
+#footer {
+    background-image: linear-gradient(to right, #a517ba, #5f1782);
+    color: #fff;
+}
+
+.footer-img {
+    width: 100%;
+}
+
+.footer-box {
+    padding: 20px;
+}
+
+.footer-box img {
+    width: 180px;
+    margin-bottom: 20px;
+}
+
+.footer-box .fa {
+    margin-right: 8px;
+    font-size: 25px;
+    height: 40px;
+    width: 40px;
+    text-align: center;
+    padding-top: 7px;
+    border-radius: 8px;
+    background-image: linear-gradient(to right, #a517ba, #5f1782);
+}
+
+.footer-box .form-control {
+    box-shadow: none !important;
+    border: none;
+    border-radius: 0;
+    margin-top: 25px;
+    max-width: 250px;
+}
+
+.footer-box .btn {
+    box-shadow: none !important;
+    border: none;
+    border-radius: 0;
+    margin-top: 25px;
+    background-image: linear-gradient(to right, #a517ba, #5f1782);
+}
